@@ -2,9 +2,9 @@
 
 ## 1. Integrantes do Grupo
 
-*   [Nome do Integrante 1]
-*   [Nome do Integrante 2]
-*   [Nome do Integrante 3]
+*  Camila do Prado Padalino - RM98316
+*  Gabriel Teixeira Machado - RM551570
+*  Guilherme Brazioli - RM98237
 
 ## 2. Objetivo e Funcionamento do Projeto
 
